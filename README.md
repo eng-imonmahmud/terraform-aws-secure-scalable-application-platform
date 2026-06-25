@@ -57,32 +57,32 @@ graph TD
 ## Screenshots Gallery
 
 ### 1. VPC Architecture
-![VPC Dashboard](screenshots/VPC%20Your%20VPCs%20vpc-0d2d73bc751a3c45b.png)
-![Public Subnets](screenshots/VPCSubnets.png)
-![Internet Gateway](screenshots/Internet%20gateways.png)
-![Route Tables](screenshots/VPC%20Route%20tables%20rtb-0e16dd5979f75084b.png)
+![VPC Dashboard](screenshots/vpc-dashboard.png)
+![Public Subnets](screenshots/vpc-subnets.png)
+![Internet Gateway](screenshots/igw.png)
+![Route Tables](screenshots/vpc-route-tables.png)
 
 ### 2. Compute & Auto Scaling
-![Launch Template](screenshots/EC2%20Launch%20templates%20scalable-app-platform.png)
-![Auto Scaling Group](screenshots/EC2%20Auto%20Scaling%20groups%20scalable-app-platform.png)
-![EC2 Instance 1](screenshots/EC2Instancesi-06660887ad4a4c904.png)
-![EC2 Instance 2](screenshots/EC2Instancesi-0cf789ccc451aeaa2.png)
+![Launch Template](screenshots/ec2-launch-template.png)
+![Auto Scaling Group](screenshots/ec2-asg.png)
+![EC2 Instance 1](screenshots/ec2-instance-1.png)
+![EC2 Instance 2](screenshots/ec2-instance-2.png)
 
 ### 3. Load Balancing & Target Groups
-![Application Load Balancer](screenshots/EC2%20Load%20balancers.png)
-![Target Group Health](screenshots/EC2%20Target%20groups%20scalable-app-platform-prod.png)
+![Application Load Balancer](screenshots/alb.png)
+![Target Group Health](screenshots/alb-target-group.png)
 
 ### 4. Security & Access Control
-![ALB Security Group](screenshots/EC2%20Security%20Groups%20sg-00c6b235e126dfb4e.png)
-![EC2 Security Group](screenshots/EC2%20Security%20Groups%20sg-02371a6d53047bd91.png)
-![IAM Role](screenshots/IAMRoles.png)
-![Systems Manager](screenshots/Systems%20Manager%20Fleet%20Manager%20Managed%20nodes.png)
+![ALB Security Group](screenshots/sg-alb.png)
+![EC2 Security Group](screenshots/sg-ec2.png)
+![IAM Role](screenshots/iam-role.png)
+![Systems Manager](screenshots/ssm-fleet-manager.png)
 
 ### 5. Storage
-![Private S3 Bucket](screenshots/Amazon%20S3%20General%20purpose%20buckets.png)
+![Private S3 Bucket](screenshots/s3-bucket.png)
 
 ### 6. Final Validation
-![Enterprise Application](screenshots/Enterprise%20App%20Platform.png)
+![Enterprise Application](screenshots/enterprise-app.png)
 
 ---
 
